@@ -54,9 +54,9 @@ def initiate_payment(request):
     data = {
         "amount": str(amount),
         "currency": settings.CHAPA_CURRENCY,
-        "email": "customer@example.com",  # Replace with actual email from booking
-        "first_name": "John",             # Replace with real data
-        "last_name": "Doe",               # Replace with real data
+        "email": "waregamoses20@gmail.com", 
+        "first_name": "John",             
+        "last_name": "kelvin",            
         "tx_ref": tx_ref,
         "callback_url": settings.CHAPA_CALLBACK_URL,
         "return_url": settings.CHAPA_RETURN_URL,

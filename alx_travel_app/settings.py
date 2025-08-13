@@ -8,9 +8,8 @@ import os
 from pathlib import Path
 import environ
 
-import os
 
-CHAPA_SECRET_KEY = os.environ.get("CHAPA_SECRET_KEY", "test-secret-key")
+CHAPA_SECRET_KEY = os.environ.get("CHAPA_SECRET_KEY", "CHASECK_TEST-NBlgtTg3oKm5VxhvD0PH2fZigfhcoNLM")
 CHAPA_BASE_URL = "https://api.chapa.co"
 CHAPA_CURRENCY = "ETB"  # Ethiopian Birr
 CHAPA_CALLBACK_URL = "https://yourdomain.com/api/payments/callback/"
